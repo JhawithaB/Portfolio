@@ -310,6 +310,31 @@ section { padding: 6rem 0; }
   width: 100%;
   height: 100%;
   object-fit: cover;
+  display: block;
+}
+.project-img video::-webkit-media-controls {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.project-img:hover video::-webkit-media-controls {
+  opacity: 1;
+}
+
+
+video::-webkit-media-controls-panel {
+  background-image: linear-gradient(transparent, rgba(26, 20, 15, 0.9)) !important;
+}
+@media (min-width: 1024px) {
+  .project-featured {
+    grid-column: 1 / -1; 
+    margin-top: 0 !important; 
+    margin-bottom: 2rem;
+  }
+
+  .project-featured .project-img {
+    aspect-ratio: 16 / 7; /* A sleek, wide landscape ratio */
+  }
 }
 .project-img img {
   position: absolute; inset: 0;
